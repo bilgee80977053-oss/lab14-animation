@@ -2,6 +2,14 @@
 
 Flutter/Dart ашигласан 10 animation дасгал. Үндсэн дэлгэц болон дасгал бүрийн `</>` товч GitHub эх кодыг нээнэ.
 
+## Гар утаснаас нэвтрэх
+
+[Motion Lab веб апп нээх](https://bilgee80977053-oss.github.io/lab14-animation/)
+
+Утасныхаа камераар QR кодыг уншуулж, лабораторийн 10 дасгалыг ажиллуулна. Апп суулгах шаардлагагүй.
+
+[<img src="docs/lab14-qr.svg" alt="Motion Lab 14 нэвтрэх QR код" width="220">](https://bilgee80977053-oss.github.io/lab14-animation/)
+
 ## Windows дээр ажиллуулах
 
 ZIP-ийг шинэ хавтаст задлаад PowerShell дээр `pubspec.yaml` байрлах хавтас руу орно.
