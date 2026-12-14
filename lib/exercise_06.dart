@@ -12,6 +12,8 @@ class _Exercise06State extends State<Exercise06> {
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '6. AnimatedContainer',
+    controls: [ElevatedButton(onPressed: () => setState(() => large = !large),
+      child: Text(large ? 'Жижигрүүлэх' : 'Томруулах'))],
     child: Column(children: [
       SizedBox(height: 260, child: Center(child: AnimatedContainer(
         // Товч дарахад 100×100 болон 250×250 хэмжээний хооронд шилжинэ.
@@ -20,7 +22,5 @@ class _Exercise06State extends State<Exercise06> {
       ))),
       Text(large ? '250 × 250' : '100 × 100'),
     ]),
-    controls: [ElevatedButton(onPressed: () => setState(() => large = !large),
-      child: Text(large ? 'Жижигрүүлэх' : 'Томруулах'))],
   );
 }

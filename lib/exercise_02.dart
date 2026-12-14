@@ -12,6 +12,8 @@ class _Exercise02State extends State<Exercise02> {
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '2. Ширээний гэрэл',
+    controls: [ElevatedButton(onPressed: () => setState(() => on = !on),
+      child: Text(on ? 'Гэрэл унтраах' : 'Гэрэл асаах'))],
     child: AnimatedContainer(
       duration: const Duration(milliseconds: 600),
       curve: Curves.easeInOut,
@@ -28,7 +30,5 @@ class _Exercise02State extends State<Exercise02> {
         Container(width: 105, height: 12, color: Colors.grey.shade600),
       ]),
     ),
-    controls: [ElevatedButton(onPressed: () => setState(() => on = !on),
-      child: Text(on ? 'Гэрэл унтраах' : 'Гэрэл асаах'))],
   );
 }

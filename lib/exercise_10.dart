@@ -21,13 +21,13 @@ class _Exercise10State extends State<Exercise10> with SingleTickerProviderStateM
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '10. Loading animation',
-    child: Column(children: [
-      RotationTransition(turns: controller, child: const Icon(Icons.refresh, size: 100, color: Colors.indigo)),
-      const SizedBox(height: 16), Text(loading ? 'Ачаалж байна…' : 'Зогссон'),
-    ]),
     controls: [ElevatedButton(onPressed: () {
       setState(() => loading = !loading);
       if (loading) { controller.repeat(); } else { controller.stop(); }
     }, child: Text(loading ? 'Зогсоох' : 'Эхлүүлэх'))],
+    child: Column(children: [
+      RotationTransition(turns: controller, child: const Icon(Icons.refresh, size: 100, color: Colors.indigo)),
+      const SizedBox(height: 16), Text(loading ? 'Ачаалж байна…' : 'Зогссон'),
+    ]),
   );
 }

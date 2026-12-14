@@ -26,6 +26,10 @@ class _Exercise09State extends State<Exercise09> with SingleTickerProviderStateM
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '9. Controller + Tween + Curve',
+    controls: [
+      ElevatedButton(onPressed: () => controller.forward(), child: const Text('Урагш')),
+      ElevatedButton(onPressed: () => controller.reverse(), child: const Text('Буцаах')),
+    ],
     child: SizedBox(width: 420, height: 150, child: LayoutBuilder(builder: (context, box) {
       return AnimatedBuilder(animation: position, builder: (_, __) => Stack(children: [
         const Center(child: Divider()),
@@ -33,9 +37,5 @@ class _Exercise09State extends State<Exercise09> with SingleTickerProviderStateM
           child: const Icon(Icons.sports_soccer, size: 52, color: Colors.black87)),
       ]));
     })),
-    controls: [
-      ElevatedButton(onPressed: () => controller.forward(), child: const Text('Урагш')),
-      ElevatedButton(onPressed: () => controller.reverse(), child: const Text('Буцаах')),
-    ],
   );
 }

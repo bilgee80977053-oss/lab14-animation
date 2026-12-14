@@ -12,6 +12,8 @@ class _Exercise03State extends State<Exercise03> {
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '3. Нар ба сар',
+    controls: [ElevatedButton(onPressed: () => setState(() => day = !day),
+      child: Text(day ? 'Сар харуулах' : 'Нар харуулах'))],
     child: Column(children: [
       // Хоёр зураг хооронд 1.2 секундэд аажмаар шилжинэ.
       ClipRRect(borderRadius: BorderRadius.circular(12), child: AnimatedCrossFade(
@@ -22,7 +24,5 @@ class _Exercise03State extends State<Exercise03> {
       )),
       const SizedBox(height: 12), Text(day ? 'Өдөр' : 'Шөнө'),
     ]),
-    controls: [ElevatedButton(onPressed: () => setState(() => day = !day),
-      child: Text(day ? 'Сар харуулах' : 'Нар харуулах'))],
   );
 }

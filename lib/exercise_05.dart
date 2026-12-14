@@ -16,7 +16,6 @@ class _Exercise05State extends State<Exercise05> {
     if (!active) return child;
     // Animate: widget-д хөдөлгөөнт эффект нэмдэг класс.
     return Animate(
-      child: child, // child: хөдөлгөөнд оруулах Text widget.
       onPlay: (controller) => controller.repeat(reverse: true), // давтаж тоглуулах.
       effects: const [ // effects: хэрэгжүүлэх эффектүүдийн жагсаалт.
         FadeEffect(begin: 0.15, end: 1.0, // begin, end: харагдах байдлын эхлэл, төгсгөлийн утга.
@@ -24,14 +23,15 @@ class _Exercise05State extends State<Exercise05> {
         SlideEffect(begin: Offset(-0.12, 0), end: Offset(0.12, 0),
           duration: Duration(milliseconds: 900), curve: Curves.easeInOut), // curve: хурдны өөрчлөлт.
       ],
+      child: child, // child: хөдөлгөөнд оруулах Text widget.
     );
   }
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '5. Animation widget',
-    child: Column(children: [animatedText('Сайн байна уу?'),
-      const SizedBox(height: 20), animatedText('Flutter Animation')]),
     controls: [ElevatedButton(onPressed: () => setState(() => active = !active),
       child: Text(active ? 'Зогсоох' : 'Эхлүүлэх'))],
+    child: Column(children: [animatedText('Сайн байна уу?'),
+      const SizedBox(height: 20), animatedText('Flutter Animation')]),
   );
 }

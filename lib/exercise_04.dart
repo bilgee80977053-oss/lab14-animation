@@ -24,11 +24,11 @@ class _Exercise04State extends State<Exercise04> with SingleTickerProviderStateM
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '4. Зүрхний цохилт',
-    child: SizedBox(height: 190, child: Center(child: ScaleTransition(scale: scale,
-      child: const Icon(Icons.favorite, size: 140, color: Colors.red)))),
     controls: [ElevatedButton(onPressed: () {
       setState(() => active = !active);
       if (active) { controller.repeat(reverse: true); } else { controller.stop(); }
     }, child: Text(active ? 'Зогсоох' : 'Эхлүүлэх'))],
+    child: SizedBox(height: 190, child: Center(child: ScaleTransition(scale: scale,
+      child: const Icon(Icons.favorite, size: 140, color: Colors.red)))),
   );
 }

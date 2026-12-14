@@ -12,6 +12,8 @@ class _Exercise08State extends State<Exercise08> {
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '8. AnimatedPositioned',
+    controls: [ElevatedButton(onPressed: () => setState(() => right = !right),
+      child: Text(right ? 'Зүүн тийш' : 'Баруун тийш'))],
     child: SizedBox(width: 420, height: 150, child: LayoutBuilder(builder: (context, box) {
       return Stack(children: [
         const Center(child: Divider()),
@@ -21,7 +23,5 @@ class _Exercise08State extends State<Exercise08> {
           child: const Icon(Icons.directions_run, size: 56, color: Colors.indigo)),
       ]);
     })),
-    controls: [ElevatedButton(onPressed: () => setState(() => right = !right),
-      child: Text(right ? 'Зүүн тийш' : 'Баруун тийш'))],
   );
 }

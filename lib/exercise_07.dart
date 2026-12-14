@@ -12,13 +12,13 @@ class _Exercise07State extends State<Exercise07> {
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '7. AnimatedOpacity',
+    controls: [ElevatedButton(onPressed: () => setState(() => visible = !visible),
+      child: Text(visible ? 'Зураг нуух' : 'Зураг харуулах'))],
     child: AnimatedOpacity(
       // 1.0: бүрэн харагдана. 0.0: бүрэн алга болно.
       opacity: visible ? 1.0 : 0.0,
       duration: const Duration(seconds: 1),
       child: Image.asset('assets/landscape.png', width: 260, height: 180, fit: BoxFit.cover),
     ),
-    controls: [ElevatedButton(onPressed: () => setState(() => visible = !visible),
-      child: Text(visible ? 'Зураг нуух' : 'Зураг харуулах'))],
   );
 }

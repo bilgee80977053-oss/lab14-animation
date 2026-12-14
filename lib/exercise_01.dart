@@ -30,6 +30,7 @@ class _Exercise01State extends State<Exercise01> with SingleTickerProviderStateM
   @override
   Widget build(BuildContext context) => DemoPage(
     title: '1. Цагдаагийн машины гэрэл',
+    controls: [ElevatedButton(onPressed: toggle, child: Text(active ? 'Унтраах' : 'Асаах'))],
     child: AnimatedBuilder(animation: controller, builder: (_, __) {
       // Улаан, цэнхэр гэрэл ээлжлэн асна.
       return Column(children: [
@@ -42,6 +43,5 @@ class _Exercise01State extends State<Exercise01> with SingleTickerProviderStateM
         Text(active ? 'Гэрэл асаалттай' : 'Гэрэл унтраалттай'),
       ]);
     }),
-    controls: [ElevatedButton(onPressed: toggle, child: Text(active ? 'Унтраах' : 'Асаах'))],
   );
 }
